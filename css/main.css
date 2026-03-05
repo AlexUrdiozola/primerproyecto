@@ -1,0 +1,57 @@
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*encabezados de los 3 html, selector de elementos*/
+header  {
+    color: white;    
+    background-color: #c600d4;
+    text-align: center;
+    padding: 10px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/*color para los titulos, selector de clase*/
+.titulo {
+    text-align: center;
+    color: #856887;
+    font-size: 48px;
+    font-weight: bold;
+}
+
+/*color del fondo*/
+body {
+    background-color: #f2f2f2;
+}
+
+/*color en texto principal*/
+.rojo{
+    color: #a72424;
+}
+
+/*especificación de subtitulos*/
+.subtitulo {
+    text-decoration: underline;
+    color: #410153;
+    font-size: 32px;
+}
+
+/*color miembros*/
+ul {
+    color: rgb(0, 177, 247);
+}
+
+/*Colores pie de página*/
+#pie {
+    background-color: #c600d4;
+    color: white;
+}
+
+nav a {
+    color: white;
+}
+
